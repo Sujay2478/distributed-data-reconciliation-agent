@@ -1,0 +1,42 @@
+{
+  "crm": {
+    "base_reliability": 0.88,
+    "description": "Customer relationship management system",
+    "field_authority": {
+      "email": 0.85,
+      "phone": 0.85,
+      "home_address": 0.75,
+      "billing_address": 0.45
+    }
+  },
+  "billing": {
+    "base_reliability": 0.94,
+    "description": "Billing and payment system",
+    "field_authority": {
+      "email": 0.65,
+      "phone": 0.55,
+      "home_address": 0.65,
+      "billing_address": 0.98
+    }
+  },
+  "shipping": {
+    "base_reliability": 0.91,
+    "description": "Shipping and fulfilment system",
+    "field_authority": {
+      "email": 0.45,
+      "phone": 0.70,
+      "home_address": 0.55,
+      "billing_address": 0.30
+    }
+  },
+  "support": {
+    "base_reliability": 0.90,
+    "description": "Customer support system",
+    "field_authority": {
+      "email": 0.90,
+      "phone": 0.90,
+      "home_address": 0.65,
+      "billing_address": 0.40
+    }
+  }
+}

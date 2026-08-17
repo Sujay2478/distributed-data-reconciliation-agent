@@ -1,0 +1,194 @@
+[
+  {
+    "entity_id": "customer_001",
+    "field": "home_address",
+    "selected_value": "14 King Street, London",
+    "selected_source": "billing",
+    "candidates": [
+      {
+        "source": "billing",
+        "value": "14 King Street, London",
+        "source_reliability_score": 0.94,
+        "domain_authority_score": 0.65,
+        "freshness_score": 0.7299,
+        "contextual_validity_score": 0.95,
+        "corroboration_score": 0.5,
+        "final_score": 0.783,
+        "justification": [
+          "Source reliability: 0.94",
+          "Domain authority for 'home_address': 0.65",
+          "Freshness: 0.73",
+          "Contextual validity: 0.95",
+          "Corroboration: 0.50",
+          "Strong verification signal: payment_verified."
+        ]
+      },
+      {
+        "source": "crm",
+        "value": "14 King Street, London",
+        "source_reliability_score": 0.88,
+        "domain_authority_score": 0.75,
+        "freshness_score": 0.5972,
+        "contextual_validity_score": 1.0,
+        "corroboration_score": 0.5,
+        "final_score": 0.7709,
+        "justification": [
+          "Source reliability: 0.88",
+          "Domain authority for 'home_address': 0.75",
+          "Freshness: 0.60",
+          "Contextual validity: 1.00",
+          "Corroboration: 0.50",
+          "Strong verification signal: customer_verified."
+        ]
+      },
+      {
+        "source": "shipping",
+        "value": "55 Hotel Road, Manchester",
+        "source_reliability_score": 0.91,
+        "domain_authority_score": 0.55,
+        "freshness_score": 0.9755,
+        "contextual_validity_score": 0.15,
+        "corroboration_score": 0.0,
+        "final_score": 0.6281,
+        "justification": [
+          "Source reliability: 0.91",
+          "Domain authority for 'home_address': 0.55",
+          "Freshness: 0.98",
+          "Contextual validity: 0.15",
+          "Corroboration: 0.00",
+          "Record is marked temporary, reducing confidence for a persistent field."
+        ]
+      }
+    ],
+    "explanation": "Selected '14 King Street, London' from billing with score 0.7830. Naive newest-record logic would have selected '55 Hotel Road, Manchester' from shipping, but the ranking model rejected that choice after considering reliability, domain authority, and record context. It ranked 0.0121 above the next candidate from crm. The winner's strongest signal was contextual validity (0.95).",
+    "requires_review": true,
+    "confidence_margin": 0.0121
+  },
+  {
+    "entity_id": "customer_002",
+    "field": "email",
+    "selected_value": "priya@example.com",
+    "selected_source": "support",
+    "candidates": [
+      {
+        "source": "support",
+        "value": "priya@example.com",
+        "source_reliability_score": 0.9,
+        "domain_authority_score": 0.9,
+        "freshness_score": 0.899,
+        "contextual_validity_score": 1.0,
+        "corroboration_score": 0.5,
+        "final_score": 0.8748,
+        "justification": [
+          "Source reliability: 0.90",
+          "Domain authority for 'email': 0.90",
+          "Freshness: 0.90",
+          "Contextual validity: 1.00",
+          "Corroboration: 0.50",
+          "Strong verification signal: customer_verified."
+        ]
+      },
+      {
+        "source": "billing",
+        "value": "priya@example.com",
+        "source_reliability_score": 0.94,
+        "domain_authority_score": 0.65,
+        "freshness_score": 0.8719,
+        "contextual_validity_score": 0.95,
+        "corroboration_score": 0.5,
+        "final_score": 0.8114,
+        "justification": [
+          "Source reliability: 0.94",
+          "Domain authority for 'email': 0.65",
+          "Freshness: 0.87",
+          "Contextual validity: 0.95",
+          "Corroboration: 0.50",
+          "Strong verification signal: payment_verified."
+        ]
+      },
+      {
+        "source": "crm",
+        "value": "priya.new@example.com",
+        "source_reliability_score": 0.88,
+        "domain_authority_score": 0.85,
+        "freshness_score": 0.9722,
+        "contextual_validity_score": 0.55,
+        "corroboration_score": 0.0,
+        "final_score": 0.7534,
+        "justification": [
+          "Source reliability: 0.88",
+          "Domain authority for 'email': 0.85",
+          "Freshness: 0.97",
+          "Contextual validity: 0.55",
+          "Corroboration: 0.00"
+        ]
+      }
+    ],
+    "explanation": "Selected 'priya@example.com' from support with score 0.8748. Naive newest-record logic would have selected 'priya.new@example.com' from crm, but the ranking model rejected that choice after considering reliability, domain authority, and record context. It ranked 0.0634 above the next candidate from billing. The winner's strongest signal was contextual validity (1.00).",
+    "requires_review": false,
+    "confidence_margin": 0.0634
+  },
+  {
+    "entity_id": "customer_003",
+    "field": "billing_address",
+    "selected_value": "91 River Lane, Bristol",
+    "selected_source": "billing",
+    "candidates": [
+      {
+        "source": "billing",
+        "value": "91 River Lane, Bristol",
+        "source_reliability_score": 0.94,
+        "domain_authority_score": 0.98,
+        "freshness_score": 0.8333,
+        "contextual_validity_score": 0.95,
+        "corroboration_score": 0.0,
+        "final_score": 0.8362,
+        "justification": [
+          "Source reliability: 0.94",
+          "Domain authority for 'billing_address': 0.98",
+          "Freshness: 0.83",
+          "Contextual validity: 0.95",
+          "Corroboration: 0.00",
+          "Strong verification signal: payment_verified."
+        ]
+      },
+      {
+        "source": "crm",
+        "value": "28 Queen Avenue, Bristol",
+        "source_reliability_score": 0.88,
+        "domain_authority_score": 0.45,
+        "freshness_score": 0.9361,
+        "contextual_validity_score": 0.8,
+        "corroboration_score": 0.5,
+        "final_score": 0.7337,
+        "justification": [
+          "Source reliability: 0.88",
+          "Domain authority for 'billing_address': 0.45",
+          "Freshness: 0.94",
+          "Contextual validity: 0.80",
+          "Corroboration: 0.50"
+        ]
+      },
+      {
+        "source": "shipping",
+        "value": "28 Queen Avenue, Bristol",
+        "source_reliability_score": 0.91,
+        "domain_authority_score": 0.3,
+        "freshness_score": 0.9389,
+        "contextual_validity_score": 0.75,
+        "corroboration_score": 0.5,
+        "final_score": 0.6983,
+        "justification": [
+          "Source reliability: 0.91",
+          "Domain authority for 'billing_address': 0.30",
+          "Freshness: 0.94",
+          "Contextual validity: 0.75",
+          "Corroboration: 0.50"
+        ]
+      }
+    ],
+    "explanation": "Selected '91 River Lane, Bristol' from billing with score 0.8362. Naive newest-record logic would have selected '28 Queen Avenue, Bristol' from shipping, but the ranking model rejected that choice after considering reliability, domain authority, and record context. Naive majority voting would have selected '28 Queen Avenue, Bristol', but corroboration is only one signal and did not outweigh stronger evidence. It ranked 0.1025 above the next candidate from crm. The winner's strongest signal was domain authority (0.98).",
+    "requires_review": false,
+    "confidence_margin": 0.1025
+  }
+]

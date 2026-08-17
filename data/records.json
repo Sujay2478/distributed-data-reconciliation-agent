@@ -1,0 +1,139 @@
+[
+  {
+    "entity_id": "customer_001",
+    "field": "home_address",
+    "source": "crm",
+    "value": "14 King Street, London",
+    "updated_at": "2026-08-05T10:00:00Z",
+    "metadata": {
+      "verification": "customer_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_001",
+    "field": "home_address",
+    "source": "billing",
+    "value": "14 King Street, London",
+    "updated_at": "2026-08-09T09:30:00Z",
+    "metadata": {
+      "verification": "payment_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_001",
+    "field": "home_address",
+    "source": "shipping",
+    "value": "55 Hotel Road, Manchester",
+    "updated_at": "2026-08-16T18:20:00Z",
+    "metadata": {
+      "verification": "order_checkout",
+      "temporary": true,
+      "temporary_reason": "hotel delivery for one order",
+      "expires_at": "2026-08-18T23:59:59Z"
+    }
+  },
+
+  {
+    "entity_id": "customer_002",
+    "field": "email",
+    "source": "crm",
+    "value": "priya.new@example.com",
+    "updated_at": "2026-08-16T16:00:00Z",
+    "metadata": {
+      "verification": "sales_rep_entered",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_002",
+    "field": "email",
+    "source": "support",
+    "value": "priya@example.com",
+    "updated_at": "2026-08-14T11:15:00Z",
+    "metadata": {
+      "verification": "customer_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_002",
+    "field": "email",
+    "source": "billing",
+    "value": "priya@example.com",
+    "updated_at": "2026-08-13T15:45:00Z",
+    "metadata": {
+      "verification": "payment_verified",
+      "temporary": false
+    }
+  },
+
+  {
+    "entity_id": "customer_003",
+    "field": "billing_address",
+    "source": "crm",
+    "value": "28 Queen Avenue, Bristol",
+    "updated_at": "2026-08-15T14:00:00Z",
+    "metadata": {
+      "verification": "customer_profile",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_003",
+    "field": "billing_address",
+    "source": "billing",
+    "value": "91 River Lane, Bristol",
+    "updated_at": "2026-08-12T12:00:00Z",
+    "metadata": {
+      "verification": "payment_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_003",
+    "field": "billing_address",
+    "source": "shipping",
+    "value": "28 Queen Avenue, Bristol",
+    "updated_at": "2026-08-15T16:00:00Z",
+    "metadata": {
+      "verification": "delivery_address",
+      "temporary": false
+    }
+  },
+
+  {
+    "entity_id": "customer_004",
+    "field": "phone",
+    "source": "crm",
+    "value": "+44 7700 900111",
+    "updated_at": "2026-08-10T10:00:00Z",
+    "metadata": {
+      "verification": "customer_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_004",
+    "field": "phone",
+    "source": "support",
+    "value": "+44 7700 900111",
+    "updated_at": "2026-08-11T09:00:00Z",
+    "metadata": {
+      "verification": "customer_verified",
+      "temporary": false
+    }
+  },
+  {
+    "entity_id": "customer_004",
+    "field": "phone",
+    "source": "billing",
+    "value": "+44 7700 900999",
+    "updated_at": "2026-08-16T08:00:00Z",
+    "metadata": {
+      "verification": "imported",
+      "temporary": false
+    }
+  }
+]
